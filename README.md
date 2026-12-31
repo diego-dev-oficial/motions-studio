@@ -1,4 +1,4 @@
-# Motion Studio
+# Motions Studio
 
 Skill única de motion design do chefe: vídeo vertical, scroll
 cinematográfico, motion web, ffmpeg/áudio e governança de skills de
